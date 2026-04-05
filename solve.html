@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>一元二次方程求解器</title>
+</head>
+<body>
+    <h1>一元二次方程求解 (Lab 51)</h1>
+    <p>请刷新页面重新输入系数。</p>
+
+    <script>
+        let inputA = prompt("请输入系数 a:");
+        let inputB = prompt("请输入系数 b:");
+        let inputC = prompt("请输入系数 c:");
+
+        let a = parseFloat(inputA);
+        let b = parseFloat(inputB);
+        let c = parseFloat(inputC);
+
+        let delta = b * b - 4 * a * c;
+
+        let x1 = (-b + Math.sqrt(delta)) / (2 * a);
+        let x2 = (-b - Math.sqrt(delta)) / (2 * a);
+
+        alert("方程的根为：\nx1 = " + x1 + "\nx2 = " + x2);
+
+        console.log("系数: a=" + a + ", b=" + b + ", c=" + c);
+        console.log("判别式 delta =" + delta);
+        console.log("结果: x1 =" + x1 + ", x2 =" + x2);
+    </script>
+</body>
+</html>
